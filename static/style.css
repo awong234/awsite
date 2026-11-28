@@ -30,3 +30,20 @@ hr {
     margin-bottom: 100px;
     width: 70%;
 }
+
+/*
+Source - https://stackoverflow.com/a/70820783
+Posted by Ahmad Moghazi, modified by community. See post 'Timeline' for change history
+Retrieved 2026-11-03, License - CC BY-SA 4.0
+*/
+
+spoiler {
+    background-color: #000000;
+    color: transparent;
+    user-select: none;
+}
+
+spoiler:hover {
+    background-color: inherit;
+    color: inherit;
+}
