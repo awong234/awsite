@@ -104,8 +104,8 @@ ineffable quality to "taste" that _cannot_ carry the day when describing how
 something should be created, especially using human language.
 
 I witnessed perhaps one of the purest expressions of this during a live
-performance of the jazz bassist Richard Bona (nevertheless his abilities extend
-far beyond jazz and bass).
+performance of the jazz bassist Richard Bona (his abilities extend far beyond
+jazz and bass).
 
 What astounded and impressed me beyond measure was a sequence where he was
 simultaneously scatting and playing his bass at the same time. As a former "jazz
