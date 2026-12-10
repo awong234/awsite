@@ -108,15 +108,16 @@ performance of the jazz bassist Richard Bona (his abilities extend far beyond
 jazz and bass).
 
 What astounded and impressed me beyond measure was a sequence where he was
-simultaneously scatting and playing his bass at the same time. As a former "jazz
-musician" in high school there wasn't any moment where I was producing music.
-Yes, I would play my part, and during my solo try to play within the key of the
-music, but it was never a genuine expression -- it was at all times a simple
-thrashing of a _trombone technician_ who had the ability to read and play music
-but no ability to _create it_. No music existed in my head. The closest I came
-was once preparing a melody before the show and writing it down so that I didn't
-look so entirely foolish on stage -- but nevertheless a melody that could hardly
-have any impact because it didn't come from a place of real emotional.
+simultaneously scatting and playing his bass simultanously -- but playing the
+very same on both ends. As a former "jazz musician" in high school there wasn't
+any moment where I was producing music. Yes, I would play my part, and during my
+solo try to play within the key of the music, but it was never a genuine
+expression -- it was at all times a simple thrashing of a _trombone technician_
+who had the ability to read and play music but no ability to _create it_. No
+music existed in my head. The closest I came was once preparing a melody before
+the show and writing it down so that I didn't look so entirely foolish on stage
+-- but nevertheless a melody that could hardly have any impact because it didn't
+come from a place of real emotional.
 
 I will forever envy and respect the people who can bring melodies into the
 world. The John Williams, the Andrew Lloyd Webbers, the Richard Bonas. All of
