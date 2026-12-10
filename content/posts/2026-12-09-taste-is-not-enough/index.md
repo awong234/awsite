@@ -45,8 +45,8 @@ started to believe that dollars earned _here_ should not necessarily be valued
 the same for an application _there_ but that's another essay for another time.)
 
 Does Rick Rubin's taste create better _art_? Does Rick Rubin's input lead to the
-fullest expression of the artist, or a reduction or distillation into that which
-is palatable to the most people?
+fullest expression of the artist, or is it actually a reduction or distillation
+into that which is palatable to the most people?
 
 Is Rick Rubin's taste even that special? Indeed, if he is successful because his
 interests align with the most people it is perhaps the case that most people
