@@ -39,10 +39,10 @@ It's his *taste* that has brought him ahead. This is the argument.
 
 This metric of success is merely that of dollars and cents, however; the same
 metric that plagues society and puts so much stock (financial or otherwise) in
-the court of the Musks and Altmans and Zuckerbergs of the world. Stock that buys
-them influence in realms wholly unrelated to their success. (I have started to
-believe that dollars earned _here_ should not necessarily be valued the same for
-an application _there_ but that's another essay for another time.)
+the court of the Musks, Altmans, Zuckerbergs, and Holmeses of the world. Stock
+that buys them influence in realms wholly unrelated to their success. (I have
+started to believe that dollars earned _here_ should not necessarily be valued
+the same for an application _there_ but that's another essay for another time.)
 
 Does Rick Rubin's taste create better _art_? Does Rick Rubin's input lead to the
 fullest expression of the artist, or a reduction or distillation into that which
