@@ -121,7 +121,7 @@ read and play music but no ability to _create it_. No music existed in my head.
 The closest I came was once preparing a melody before the show and writing it
 down so that I didn't look so entirely foolish on stage -- but nevertheless a
 melody that could hardly have any impact because it didn't come from a place of
-real emotional.
+real emotion.
 
 I will forever envy and respect the people who can bring melodies into the
 world. The John Williams, the Andrew Lloyd Webbers, the Alan Menkens, the
