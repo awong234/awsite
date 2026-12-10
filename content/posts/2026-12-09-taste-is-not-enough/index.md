@@ -79,7 +79,8 @@ over the years you might try to describe it. Melancholy. Slow. A tinge of
 brightness and darkness at times. Uses a piano. Sometimes with two hands.
 
 No matter your "taste" you will never produce Moonlight Sonata this way. Even if
-we afford that this AI can produce truly beautiful music.
+we afford that this AI can produce truly beautiful music. No length or detail of
+this type of prompting will render it.
 
 But you are insistent and you begin to learn the formalisms of music. It's in C♯
 minor. Its tempo is _adagio_. It's in cut time. It has a throughline of triplets
