@@ -3,8 +3,8 @@ title: Taste is not enough
 author: Alec Wong
 date: 2026-12-09
 cover: 500px-Beethoven.jpg
-category: [technology, life]
-tags: [ai]
+category: [life]
+tags: [ai, music, art]
 ---
 
 I have written about my
