@@ -25,8 +25,9 @@ jest or both -- on his interview with Anderson Cooper.
 > https://www.musicradar.com/news/rick-rubin-mystery-producer
 
 I saw it first on Reddit, and it is perhaps a joke satirizing the state of vibe
-coding. But to my surprise and chagrin Mr. Rubin has himself chimed in on the
-subject directly, calling vibe-coding the ["punk rock of
+coding. But to my surprise, chagrin, and second-hand embarrassment Mr. Rubin has
+himself chimed in on the subject directly, calling vibe-coding the ["punk rock
+of
 software"](https://theneedledrop.com/news/rick-rubin-says-ai-vibe-coding-is-the-punk-rock-of-software-and-shares-new-digial-book-all-about-it/).
 Yes. I can sense the rebellion. Really fighting the power there.
 
