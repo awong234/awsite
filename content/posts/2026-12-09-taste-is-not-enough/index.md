@@ -96,8 +96,8 @@ the notes precisely using the language of music onto a sheet and feed this into
 the AI. At last, it appears: but it _still_ doesn't sound the way it does in your
 head. Emphasis, dynamics, they're not right.
 
-You are insistent finally and learn how to play the piano yourself. It is only
-then that the dream is realized.
+Your motivation is unshakeable and learn how to play the piano yourself. It is
+only then that the dream is realized.
 
 Because no matter how much context you can provide an AI model there is an
 ineffable quality to "taste" that _cannot_ carry the day when describing how
