@@ -60,7 +60,7 @@ the craft of music in order to have productive discussions with the artists.
 Consider what you're best at; or at least an activity you're very passionate
 about. Consider how you would react to someone who had _no clue_ about the craft
 but nevertheless told you what they enjoyed, and that perhaps they didn't enjoy
-what you do. I think your reaction would be to _fuck off_. 关你屁事.
+what you do. I think your reaction would be to say _fuck off_. 关你屁事.
 
 ## Moonlight Sonata -- a thought experiment
 
