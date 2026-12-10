@@ -123,4 +123,6 @@ them possessed "taste" but without the technical ability _none_ of them could
 have realized their dreams.
 
 Taste is not enough, and whether your taste is special or not you cannot create
-art with taste alone.
+art with taste alone. And more importantly, AI (no matter its capability)
+_cannot_ possibly mediate ideas that you have especially with experiences that
+transcend definition such as music. It must come from you.
