@@ -126,8 +126,9 @@ real emotion.
 
 I will forever envy and respect the people who can bring melodies into the
 world. The John Williams, the Andrew Lloyd Webbers, the Alan Menkens, the
-Richard Bonas -- the Beethovens. All of them possessed "taste" but without the
-technical ability _none_ of them could have realized their dreams.
+Rogers, the Hammersteins, the Richard Bonas -- the Beethovens. All of them
+possessed "taste" but without the technical ability _none_ of them could have
+realized their dreams.
 
 Taste is not enough, and whether your taste is special or not you cannot create
 art with taste alone. And more importantly, AI (no matter its capability)
