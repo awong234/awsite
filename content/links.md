@@ -58,4 +58,4 @@
 - ["There's no such thing as Just a Tool", Iris Meredith, Aug 29 2026](https://deadsimpletech.com/blog/no-such-thing-as-just-a-tool)
 - ["Commodified Intelligence", Mond, Sept 25 2026](https://herecomesthemoon.net/2026/09/commodified-intelligence/index.html)
 - ["Forty-two reasons to hate AI"](https://homepage.farm/ai.html)
-
+- ["AI made me quit my developer career", Francesco Schwarz, ](https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/)
