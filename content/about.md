@@ -4,8 +4,9 @@ title: About Me
 
 I grew up in Queens, New York City, went to undergrad at UNL, graduate school at
 Cornell, and now am living in Cleveland working for Progressive Insurance. My
-main hobbies are PC games & photography, and this year I've picked up
-espresso-making.
+main hobbies are PC games & photography, and this year (2026) I've begun
+learning Chinese, shooting film, and volunteering at the Holden Forests &
+Gardens as a Library Assistant among other capacities.
 
 # The Website
 
@@ -29,6 +30,9 @@ I graduated from my Master’s degree in Quantitative Ecology in 2018, and have
 since moved to Cleveland, OH, where I am now a data analyst at Progressive
 Insurance, working on the Staffing and Efficiency agenda in Claims.
 
+Everything in this website is written by my hands unless expressly indicated
+otherwise.
+
 # Professional Interests
 
 I am interested in websites and how they're put together. I never did the whole
@@ -40,23 +44,28 @@ this point, does anyone really write *just* HTML anymore? This website uses:
 - A teensy bit of R Markdown compiled locally to markdown.
 - Server running PHP 7 and Apache2.
 
-## Statistics & Machine Learning
+## Statistics & Human Intelligence
 
-Applications of spatial data in particular has always interested me; kriging,
-Gaussian processes, and more recently convolutional neural networks.
+I spent some time in 2023-2025 learning how neural networks are made when I
+joined Data Science for a time. Unfortunately AI has made that entire endeavor
+purely academic, for the data science solution space has shrunk to a singular
+point of "💡 let's run the data through an LLM". First it was "let's run the data
+through an OpenAI API", now it's "let's run the data through a smaller LLM that
+we fine-tune". But in all cases there is one solution -- and it works well,
+admittedly, or it wouldn't be done.
 
-I enjoy learning new methods where I can, and employing what I know at work.
+I am now returning my interest to _human intelligence_; that is, inferential
+statistical modeling.
 
-I'd say I'm competent with:
+I have found predictive modeling nearly counter to the mission of science --
+that a _human_ should understand and explain the state and behaviors of a
+system. Predictive "modeling" has aimed and succeeded only at mimicking the
+behaviors of a system, and sweeping understanding of the system under the rug of
+"the black box". The term "models" are not at all apt as they do not simplify
+the system with an aim to improve understanding.
 
-- Bayesian MCMC hierarchical models
-- GLM's
-- GAM's
-
-I'd like to learn more about:
-
-- Time series modeling
-- Neural networks
+So I return to my primary interest in inferential statistics: there is so much
+more space to improve our ability to detect what is real, what is fact.
 
 ## Programming
 
@@ -79,4 +88,4 @@ culture of sharing in discovery.
 - 2020 ["Sarcasm: Practicing programming techniques via an R package" – satRday Columbus](https://www.youtube.com/watch?v=_ulDpEcjZEA)
 - 2021 ["You’re a Parselmouth, Harry! Speaking python inside of R workflows" – satRday Columbus, Cleveland R User Group](https://www.youtube.com/watch?v=rAvPJzCKCCg)
 - 2022 - Present [Co-organizer of the Cleveland R User Group](https://www.meetup.com/cleveland-user-group/)
-- 2023 - Present ["Data Laundry" series of live workshop examples](https://github.com/awong234/laundry-day)
+- 2023 - 2026 ["Data Laundry" series of live workshop examples](https://github.com/awong234/laundry-day)
